@@ -2,7 +2,7 @@
     import org.rpgleparser.RpgLexer;
     import org.antlr.v4.runtime.TokenStream;
     import org.rpgleparser.RpgParser;
-    import org.rpgleparser.utils.FixedWidthBufferedReader.FixedWidthBufferedReader(PushbackReader)
+    import org.rpgleparser.utils.FixedWidthBufferedReader;
     
     final ANTLRInputStream input = new ANTLRInputStream(inputString);
     // OR use the following to ensure each line has at least 100 characters in it.
