@@ -17,3 +17,19 @@ The standard ANTLR4 toStringTree prints the tree out in lisp(ish) format in one 
         String treeString = TreeUtils.printTree(tree, parser);
         System.out.println(treeString);
 
+#### Example output
+		    (cspec_fixed_standard
+		      (csBEGSR
+		        BEGSR
+		        (cspec_fixed_standard_parts
+		          (factor (factorContent SUBRT1))
+		          (resultType '              ')
+		          '     '
+		          '  '
+		          (resultIndicator '  ')
+		          (resultIndicator '  ')
+		          (resultIndicator '  ')
+		          \r\n
+		        )
+		      )
+		    )
